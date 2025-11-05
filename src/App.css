@@ -1,0 +1,158 @@
+body{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  background-color: rgb(49, 40, 40);
+  color: white;
+}
+.container{
+ width: 50vw;
+  height: 60vh;
+  margin: 100px auto;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-direction: column;
+}
+.container .header{
+  width: 100%;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  text-transform: capitalize;
+  gap: 40px;
+}
+.h1{
+  text-align: center;
+  color: rgb(233, 48, 233);
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.header input{
+  width: 50%;
+  margin: auto;
+  height: 40px;
+  background-color: rgb(55, 45, 45);
+  border: 2px solid wheat;
+  outline-color: wheat;
+  padding: 4px 6px;
+  color: white;
+  font-size: 17px;
+}
+.header input::placeholder{
+  color: white;
+  font-size: 17px;
+
+}
+.board{
+  width: 100%;
+  display: flex;
+  margin: auto;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.todo{
+  height: 300px;
+  max-height: 400px;
+  width: 33%;
+  display: flex;
+  flex-direction: column;
+ 
+}
+.todo h1{
+  font-size: 20px;
+  background-color: purple;
+  text-align: center;
+  padding: 10px 0px;
+}
+.doing{
+    height: 300px;
+  max-height: 400px;
+  width: 33%;
+  display: flex;
+  flex-direction: column;
+ 
+}
+.doing h1{
+  font-size: 20px;
+  background-color: rgb(78, 236, 78);
+  text-align: center;
+  padding: 10px 0px;
+}
+.done{
+    height: 300px;
+  max-height: 400px;
+  width: 33%;
+  display: flex;
+  flex-direction: column;
+ 
+}
+.done h1{
+  font-size: 20px;
+  background-color: rgb(217, 51, 51);
+  text-align: center;
+  padding: 10px 0px;
+}
+.items{
+width: 95%;
+height:35px;
+display: flex;
+justify-content: space-between;
+background-color: rgb(74, 58, 58);
+padding: 6px 10px;
+font-size: 18px;
+}
+.span-item{
+  display:flex;
+  justify-content: center;
+  align-items: center;
+gap: 4px;
+}
+.update{
+  color: rgb(63, 231, 63);
+  cursor: pointer;
+}
+.delete{
+  color: rgb(241, 44, 44);
+  cursor: pointer;
+}
+
+.items-parent{
+  display: flex;
+  width: 100%;
+  height: 400px;
+  overflow-y: scroll;
+  flex-direction: column;
+  overflow-y: scroll;
+  gap: 10px;
+}
+
+.items-parent::-webkit-scrollbar{
+  width: 0px;
+}
+@media (max-width:700px){
+  .container{
+    width: 90vw;
+   
+  }
+  .container .header{
+    width:80%
+  }
+  .header input{
+    width: 100%;
+  }
+  .board{
+    width: 96vw;
+    m
+  }
+  .board .todo{
+    width: 33%;
+  }
+}
